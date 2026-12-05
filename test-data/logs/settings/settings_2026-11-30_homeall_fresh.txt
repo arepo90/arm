@@ -1,0 +1,90 @@
+# M1 was in PWM mode when it connected: zero duty, then it held by itself
+# M2 was in PWM mode when it connected: zero duty, then it held by itself
+# M3 was in PWM mode when it connected: zero duty, then it held by itself
+# pose <point|rest> | pose <name> <deg|-> <deg|-> <deg|-> | pose <name> here | poses
+# M1 active open, dir 1, homed, max 239.7 deg, spring table, at -0.8 deg, 7 mA, 8.1 V, 26 C, alarm 0x00
+# M1 encoder angle 3560, open angle 3569: -0.8 deg from open (the axis: -0.8)
+# M2 active open, dir 1, homed, max 177.6 deg, spring table, at -0.6 deg, 0 mA, 8.1 V, 25 C, alarm 0x00
+# M2 encoder angle 1152, open angle 1159: -0.6 deg from open (the axis: -0.6)
+# M3 active open, dir 1, homed, max 189.3 deg, spring table, at 0.2 deg, 0 mA, 8.1 V, 24 C, alarm 0x00
+# M3 encoder angle 750, open angle 748: 0.2 deg from open (the axis: 0.2)
+# M1 active open, dir 1, homed, max 239.7 deg, spring table, at -0.8 deg, 0 mA, 8.2 V, 26 C, alarm 0x00
+P k 0.94 N*m/A
+P r 1.87 ohm
+P ke 1.25 V*s/rad
+P i_kp 0.1 duty/A
+P i_ki 10 duty/(A*s)
+P i_max 2 A
+P i_min_duty 6 %
+P i_lag 2 ms
+P i_hard 2.1 A
+P duty_max 95 %
+P vel_tau 8 ms
+P imp_k 1.5 N*m/rad
+P imp_b 0.25 N*m*s/rad
+P imp_ki 3 N*m/(rad*s)
+P imp_i_max 0.2 N*m
+P imp_deadband 1 deg
+P accel 343.775 deg/s^2
+P move_speed 60 deg/s
+P open_speed 60 deg/s
+P track_speed 90 deg/s
+P tension -0.15 N*m
+P wall_k 5 N*m/rad
+P wall_b 0.3 N*m*s/rad
+P wall_min -5 deg
+P approach_speed 35 deg/s
+P stall_frac 0.3
+P stall_time 80 ms
+P contact_tau 0.15 N*m
+P contact_time 30 ms
+P contact_err 5 deg
+P grip 0.15 N*m
+P grip_imp 1
+P grip_k 2 N*m/rad
+P grip_rate 1 N*m/s
+P grip_max 0.8 N*m
+P torque_b 0.3 N*m*s/rad
+P grip_wall 20 deg
+P slip 0 deg
+P slip_step 0.05 N*m
+P still_band 0.5 deg
+P still_time 500 ms
+P cal_speed 30 deg/s
+P runaway_speed 200 deg/s
+P runaway_time 50 ms
+P duty_sign -1
+P current_sign 0
+P current_supply 1
+P rate 500 Hz
+P in_voice 1
+P in_emg 1
+P in_hall 1
+P autostart 2
+P voice_threshold 0.6
+P hall_open 0.88 mT
+P hall_closed 14.2 mT
+P hall_tau 30 ms
+P hall_gamma 0.5
+P hall_dead 5 %
+P emg_clench 2907 counts
+P emg_relax 1859 counts
+P emg_hold 10 ms
+P emg_refractory 800 ms
+P emg_env_tau 10 ms
+P home_speed 20 deg/s
+P home_tau 0.6 N*m
+P home_push 0.35 N*m
+P home_travel 360 deg
+P home_stall 200 ms
+P home_margin 3 deg
+P home_tolerance 15 deg
+P home_cal 2
+OK get
+CAL 1 23967 close 76 102 168 221 269 314 364 433 517 594 655 719 825 962 1092 1159 open -84 -80 -82 -81 -76 -53 -35 -18 -7 -5 14 45 82 134 201 256
+CAL 2 17762 close 123 159 192 236 290 339 416 474 551 612 668 706 780 870 991 1031 open -100 -97 -77 -61 -48 -25 -11 14 27 44 54 72 89 133 177 221
+CAL 3 18930 close 138 148 185 232 294 368 454 506 563 599 647 734 846 985 1214 1282 open -76 -65 -60 -53 -39 -29 -13 2 23 36 52 67 103 161 219 277
+OK table
+# M1 idle -, dir 1, homed, max 239.7 deg, spring table, at -0.8 deg, 0 mA, 8.2 V, 26 C, alarm 0x00
+# M2 idle -, dir 1, homed, max 177.6 deg, spring table, at -0.6 deg, 0 mA, 8.1 V, 25 C, alarm 0x00
+# M3 idle -, dir 1, homed, max 189.3 deg, spring table, at 0.2 deg, 0 mA, 8.1 V, 24 C, alarm 0x00

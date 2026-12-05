@@ -1,0 +1,40 @@
+19:05:02.735 connected to /dev/ttyACM0
+19:05:02.750 torque v1; settings built-in (none saved)
+19:05:02.750 torque control, Delivery 2 (README section 9). One command per line; [s] = servo 1-3, none = all.
+19:05:02.750 enable [s] (hold here) | free [s] | stop [s] (hold here) | home [s] (relax open, that is 0) | zero [s]
+19:05:02.750 grab [s] | release [s] | grip <N*m> | open [s] (only tension)
+19:05:02.750 move <s> <deg> | torque <s> <N*m> (pure torque, weight bench) | cal [s] (empty hand)
+19:05:02.750 max <s> <deg|here> (closed limit) | dir <s> <1|-1> (counts rise when closing?) | table [s]
+19:05:02.750 set <name> <value> | get [name] | save | load | defaults | log <n> (L line every n cycles, 0 off)
+19:05:02.750 info | status | wdtest (hangs: the watchdog must reset the Teensy) | help
+19:05:02.750 torque v1, 500 Hz, cycle max 480 us, overruns 0, dropped lines 0, settings built-in, watchdog on
+19:05:02.750 M1 idle -, dir 0, not homed, max 0.0 deg, no spring table, at -0.0 deg, 0 mA, 7.8 V, 27 C, alarm 0x00
+19:05:02.750 M2 offline -, dir 0, not homed, max 0.0 deg, no spring table, at 0.0 deg, 0 mA, 0.0 V, 0 C, alarm 0x00
+19:05:02.750 M3 offline -, dir 0, not homed, max 0.0 deg, no spring table, at 0.0 deg, 0 mA, 0.0 V, 0 C, alarm 0x00
+19:05:12.520 > dir 1 -1
+19:05:12.520 OK dir
+19:05:17.211 > home 1
+19:05:17.214 OK home
+19:05:17.712 M1 homed: open is 0
+19:05:36.195 > max 1 720
+19:05:36.195 M1 closed limit 720.0 deg; save to keep it
+19:05:36.196 OK max
+19:05:39.754 > log 1
+19:05:39.755 OK log 1
+19:05:39.757 recording 2026-10-30_190502/log_001.csv
+19:05:46.510 > torque 1 0.12
+19:05:46.511 OK torque
+19:05:52.384 > torque 1 0.3
+19:05:52.385 OK torque
+19:05:58.932 > torque 1 0.17
+19:05:58.933 OK torque
+19:06:05.543 > torque 1 0.05
+19:06:05.545 OK torque
+19:06:11.627 > release 1
+19:06:11.628 OK release
+19:06:13.458 M1 open
+19:06:16.802 > log 0
+19:06:16.802 OK log 0
+19:06:17.850 saved 2026-10-30_190502/log_001.csv (plot: torque.py plot <file>)
+19:06:20.758 > free 1
+19:06:20.759 OK free

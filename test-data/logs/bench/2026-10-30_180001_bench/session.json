@@ -1,0 +1,1864 @@
+{
+ "kind": "bench",
+ "servo_id": 1,
+ "started": "2026-10-30_180001",
+ "firmware": "1",
+ "port": "/dev/ttyACM0",
+ "rate_hz": 500,
+ "imax_ma": 2000,
+ "runs": [
+  {
+   "file": "runs/001_free_noise.csv",
+   "test": "free_noise",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     2000,
+     0
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1000,
+    "overruns": 0,
+    "bus_errors": 0
+   }
+  },
+  {
+   "file": "runs/002_free_breakaway.csv",
+   "test": "free_breakaway",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     4000,
+     400
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 324,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty_sign": 1,
+   "phase": "coarse"
+  },
+  {
+   "file": "runs/003_free_breakaway.csv",
+   "test": "free_breakaway",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     4000,
+     64.6
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1451,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty_sign": 1,
+   "phase": "fine"
+  },
+  {
+   "file": "runs/004_free_breakaway.csv",
+   "test": "free_breakaway",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     4000,
+     64.6
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1337,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty_sign": 1,
+   "phase": "fine"
+  },
+  {
+   "file": "runs/005_free_breakaway.csv",
+   "test": "free_breakaway",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     4000,
+     -400
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 321,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty_sign": -1,
+   "phase": "coarse"
+  },
+  {
+   "file": "runs/006_free_breakaway.csv",
+   "test": "free_breakaway",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     4000,
+     -62.0
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1550,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty_sign": -1,
+   "phase": "fine"
+  },
+  {
+   "file": "runs/007_free_breakaway.csv",
+   "test": "free_breakaway",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     4000,
+     -62.0
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1297,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty_sign": -1,
+   "phase": "fine"
+  },
+  {
+   "file": "runs/008_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     80
+    ],
+    [
+     1000,
+     80
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 80
+  },
+  {
+   "file": "runs/009_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -80
+    ],
+    [
+     1000,
+     -80
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -80
+  },
+  {
+   "file": "runs/010_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     120
+    ],
+    [
+     1000,
+     120
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 120
+  },
+  {
+   "file": "runs/011_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -120
+    ],
+    [
+     1000,
+     -120
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -120
+  },
+  {
+   "file": "runs/012_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     160
+    ],
+    [
+     1000,
+     160
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 160
+  },
+  {
+   "file": "runs/013_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -160
+    ],
+    [
+     1000,
+     -160
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -160
+  },
+  {
+   "file": "runs/014_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     200
+    ],
+    [
+     1000,
+     200
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 200
+  },
+  {
+   "file": "runs/015_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -200
+    ],
+    [
+     1000,
+     -200
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -200
+  },
+  {
+   "file": "runs/016_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     300
+    ],
+    [
+     1000,
+     300
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 300
+  },
+  {
+   "file": "runs/017_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -300
+    ],
+    [
+     1000,
+     -300
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -300
+  },
+  {
+   "file": "runs/018_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     400
+    ],
+    [
+     1000,
+     400
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 400
+  },
+  {
+   "file": "runs/019_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -400
+    ],
+    [
+     1000,
+     -400
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -400
+  },
+  {
+   "file": "runs/020_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     500
+    ],
+    [
+     1000,
+     500
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 500
+  },
+  {
+   "file": "runs/021_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -500
+    ],
+    [
+     1000,
+     -500
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -500
+  },
+  {
+   "file": "runs/022_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     600
+    ],
+    [
+     1000,
+     600
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": 600
+  },
+  {
+   "file": "runs/023_free_step.csv",
+   "test": "free_step",
+   "points": [
+    [
+     0,
+     -600
+    ],
+    [
+     1000,
+     -600
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "duty": -600
+  },
+  {
+   "file": "runs/024_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     5000,
+     900
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 272,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/025_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     58
+    ],
+    [
+     5000,
+     -450
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 614,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/026_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     14
+    ],
+    [
+     4000,
+     104
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1039,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/027_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     14
+    ],
+    [
+     4000,
+     104
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 981,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/028_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     14
+    ],
+    [
+     4000,
+     -76
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1115,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/029_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     14
+    ],
+    [
+     4000,
+     -76
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1115,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/030_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     -9
+    ],
+    [
+     400,
+     -9
+    ],
+    [
+     400,
+     32
+    ],
+    [
+     900,
+     32
+    ],
+    [
+     900,
+     -9
+    ],
+    [
+     1400,
+     -9
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/031_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     -9
+    ],
+    [
+     400,
+     -9
+    ],
+    [
+     400,
+     32
+    ],
+    [
+     900,
+     32
+    ],
+    [
+     900,
+     -9
+    ],
+    [
+     1400,
+     -9
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 0.5
+  },
+  {
+   "file": "runs/032_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     112
+    ],
+    [
+     3000,
+     112
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 13827,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 0.5,
+   "direction": 1,
+   "extra": 60
+  },
+  {
+   "file": "runs/033_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -90
+    ],
+    [
+     3000,
+     -90
+    ]
+   ],
+   "stop_pos": 15366,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 0.5,
+   "direction": -1,
+   "extra": 60
+  },
+  {
+   "file": "runs/034_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     202
+    ],
+    [
+     3000,
+     202
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 15366,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 0.5,
+   "direction": 1,
+   "extra": 150
+  },
+  {
+   "file": "runs/035_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -180
+    ],
+    [
+     3000,
+     -180
+    ]
+   ],
+   "stop_pos": 15368,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 0.5,
+   "direction": -1,
+   "extra": 150
+  },
+  {
+   "file": "runs/036_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     5000,
+     900
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 303,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/037_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     69
+    ],
+    [
+     5000,
+     -450
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 630,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/038_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     22
+    ],
+    [
+     4000,
+     120
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1053,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/039_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     22
+    ],
+    [
+     4000,
+     120
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1003,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/040_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     22
+    ],
+    [
+     4000,
+     -75
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1096,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/041_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     22
+    ],
+    [
+     4000,
+     -75
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1096,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/042_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     -2
+    ],
+    [
+     400,
+     -2
+    ],
+    [
+     400,
+     43
+    ],
+    [
+     900,
+     43
+    ],
+    [
+     900,
+     -2
+    ],
+    [
+     1400,
+     -2
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/043_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     -2
+    ],
+    [
+     400,
+     -2
+    ],
+    [
+     400,
+     43
+    ],
+    [
+     900,
+     43
+    ],
+    [
+     900,
+     -2
+    ],
+    [
+     1400,
+     -2
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 1.0
+  },
+  {
+   "file": "runs/044_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     126
+    ],
+    [
+     3000,
+     126
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 13829,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 1.0,
+   "direction": 1,
+   "extra": 60
+  },
+  {
+   "file": "runs/045_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -84
+    ],
+    [
+     3000,
+     -84
+    ]
+   ],
+   "stop_pos": 15366,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 1.0,
+   "direction": -1,
+   "extra": 60
+  },
+  {
+   "file": "runs/046_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     216
+    ],
+    [
+     3000,
+     216
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 15365,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 1.0,
+   "direction": 1,
+   "extra": 150
+  },
+  {
+   "file": "runs/047_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -174
+    ],
+    [
+     3000,
+     -174
+    ]
+   ],
+   "stop_pos": 15366,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 1.0,
+   "direction": -1,
+   "extra": 150
+  },
+  {
+   "file": "runs/048_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     5000,
+     900
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 376,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/049_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     93
+    ],
+    [
+     5000,
+     -450
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 658,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/050_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     42
+    ],
+    [
+     4000,
+     150
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1104,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/051_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     42
+    ],
+    [
+     4000,
+     150
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1088,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/052_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     42
+    ],
+    [
+     4000,
+     -66
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1186,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/053_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     42
+    ],
+    [
+     4000,
+     -66
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1182,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/054_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     13
+    ],
+    [
+     400,
+     13
+    ],
+    [
+     400,
+     67
+    ],
+    [
+     900,
+     67
+    ],
+    [
+     900,
+     13
+    ],
+    [
+     1400,
+     13
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/055_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     13
+    ],
+    [
+     400,
+     13
+    ],
+    [
+     400,
+     67
+    ],
+    [
+     900,
+     67
+    ],
+    [
+     900,
+     13
+    ],
+    [
+     1400,
+     13
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.0
+  },
+  {
+   "file": "runs/056_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     154
+    ],
+    [
+     3000,
+     154
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 13833,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.0,
+   "direction": 1,
+   "extra": 60
+  },
+  {
+   "file": "runs/057_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -74
+    ],
+    [
+     3000,
+     -74
+    ]
+   ],
+   "stop_pos": 15366,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.0,
+   "direction": -1,
+   "extra": 60
+  },
+  {
+   "file": "runs/058_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     244
+    ],
+    [
+     3000,
+     244
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 15364,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.0,
+   "direction": 1,
+   "extra": 150
+  },
+  {
+   "file": "runs/059_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -164
+    ],
+    [
+     3000,
+     -164
+    ]
+   ],
+   "stop_pos": 15366,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.0,
+   "direction": -1,
+   "extra": 150
+  },
+  {
+   "file": "runs/060_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     5000,
+     900
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 437,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/061_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     113
+    ],
+    [
+     5000,
+     -450
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 708,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "coarse",
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/062_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     55
+    ],
+    [
+     4000,
+     179
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1061,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/063_load_breakaway_up.csv",
+   "test": "load_breakaway_up",
+   "points": [
+    [
+     0,
+     55
+    ],
+    [
+     4000,
+     179
+    ]
+   ],
+   "stop_pos": 300,
+   "stop_neg": 40,
+   "end": {
+    "reason": "stop_neg",
+    "samples": 1087,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/064_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     55
+    ],
+    [
+     4000,
+     -69
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1188,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/065_load_breakaway_down.csv",
+   "test": "load_breakaway_down",
+   "points": [
+    [
+     0,
+     55
+    ],
+    [
+     4000,
+     -69
+    ]
+   ],
+   "stop_pos": 40,
+   "stop_neg": 300,
+   "end": {
+    "reason": "stop_pos",
+    "samples": 1225,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "phase": "fine",
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/066_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     20
+    ],
+    [
+     400,
+     20
+    ],
+    [
+     400,
+     82
+    ],
+    [
+     900,
+     82
+    ],
+    [
+     900,
+     20
+    ],
+    [
+     1400,
+     20
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/067_load_inband.csv",
+   "test": "load_inband",
+   "points": [
+    [
+     0,
+     20
+    ],
+    [
+     400,
+     20
+    ],
+    [
+     400,
+     82
+    ],
+    [
+     900,
+     82
+    ],
+    [
+     900,
+     20
+    ],
+    [
+     1400,
+     20
+    ]
+   ],
+   "stop_pos": 30,
+   "stop_neg": 30,
+   "end": {
+    "reason": "done",
+    "samples": 700,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.5
+  },
+  {
+   "file": "runs/068_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     173
+    ],
+    [
+     3000,
+     173
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 13836,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.5,
+   "direction": 1,
+   "extra": 60
+  },
+  {
+   "file": "runs/069_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -72
+    ],
+    [
+     3000,
+     -72
+    ]
+   ],
+   "stop_pos": 15366,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.5,
+   "direction": -1,
+   "extra": 60
+  },
+  {
+   "file": "runs/070_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     263
+    ],
+    [
+     3000,
+     263
+    ]
+   ],
+   "stop_pos": 0,
+   "stop_neg": 15364,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.5,
+   "direction": 1,
+   "extra": 150
+  },
+  {
+   "file": "runs/071_load_const.csv",
+   "test": "load_const",
+   "points": [
+    [
+     0,
+     -162
+    ],
+    [
+     3000,
+     -162
+    ]
+   ],
+   "stop_pos": 15365,
+   "stop_neg": 0,
+   "end": {
+    "reason": "done",
+    "samples": 1500,
+    "overruns": 0,
+    "bus_errors": 0
+   },
+   "mass_kg": 2.5,
+   "direction": -1,
+   "extra": 150
+  }
+ ],
+ "dmax": 900,
+ "radius_m": 0.0085,
+ "masses_kg": [
+  0.5,
+  1.0,
+  2.0,
+  2.5
+ ],
+ "breakaways": {
+  "0.5": [
+   52.5,
+   -29.5
+  ],
+  "1.0": [
+   65.5,
+   -24.0
+  ],
+  "2.0": [
+   93.5,
+   -14.0
+  ],
+  "2.5": [
+   113.0,
+   -11.5
+  ]
+ },
+ "duty_pos_sign": -1,
+ "up_sign": -1,
+ "bottom": 3418,
+ "top": -13649,
+ "travel": 17067
+}
