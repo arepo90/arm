@@ -1,6 +1,6 @@
 # A. Firmware
 
-Bare-metal C for the hand's Teensy 4.1. No Arduino and no HAL: PJRC's register header
+Bare-metal C for the hand's Teensy 4.1: PJRC's register header
 (`include/imxrt.h`), a startup file and one short C file per peripheral.
 
 | Path | Content |
@@ -30,6 +30,3 @@ make -C test/elbow    # elbow mode on a simulated finger with objects
 make -C test/emg      # EMG clench detector on a simulated signal
 make -C test/eeprom   # EEPROM emulation against the Teensy core's (needs PlatformIO's Teensy core)
 ```
-
-`test/gfx`, `test/servo` and `test/main` compare this firmware with the earlier Arduino version,
-which is not in this repository.
