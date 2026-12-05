@@ -1,0 +1,3 @@
+[submodule "phone-app"]
+	path = phone-app
+	url = https://github.com/arepo90/arm-interface.git

@@ -7,4 +7,8 @@
 | [`cad/`](cad) | C | Hand and forearm assembly (STEP, SLDASM) |
 | [`electronics/`](electronics) | D | Schematic, PCB layout and Gerber files |
 | [`voice-model/`](voice-model) | E | Training and quantisation scripts, test-set results |
-| [`phone-app/`](phone-app) | F | Companion web app (own repository) |
+| [`phone-app/`](phone-app) | F | Companion web app: the [arm-interface](https://github.com/arepo90/arm-interface) repository, linked as a submodule |
+
+```bash
+git clone --recurse-submodules https://github.com/arepo90/arm.git
+```
