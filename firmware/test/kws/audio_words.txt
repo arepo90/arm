@@ -1,0 +1,9 @@
+length 82.0
+26.00 computer
+27.40 close
+37.50 stop
+39.00 close
+41.00 computer
+42.40 open
+46.00 computer
+47.40 point
