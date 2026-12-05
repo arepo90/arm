@@ -1,0 +1,57 @@
+train: 31158 keyword, 30000 unknown pool; val 7638; test 8157
+arch tc_s: 13964 parameters, 336384 multiply-adds per inference
+epoch  1 loss 2.181 val acc 0.5480
+epoch  2 loss 1.820 val acc 0.6087
+epoch  3 loss 1.526 val acc 0.7736
+epoch  4 loss 1.234 val acc 0.7959
+epoch  5 loss 1.089 val acc 0.8397
+epoch  6 loss 1.013 val acc 0.8531
+epoch  7 loss 0.965 val acc 0.8854
+epoch  8 loss 0.925 val acc 0.8623
+epoch  9 loss 0.900 val acc 0.8819
+epoch 10 loss 0.877 val acc 0.8778
+epoch 11 loss 0.856 val acc 0.8769
+epoch 12 loss 0.840 val acc 0.8881
+epoch 13 loss 0.824 val acc 0.8775
+epoch 14 loss 0.811 val acc 0.8981
+epoch 15 loss 0.804 val acc 0.9025
+epoch 16 loss 0.791 val acc 0.9212
+epoch 17 loss 0.782 val acc 0.9103
+epoch 18 loss 0.778 val acc 0.9180
+epoch 19 loss 0.768 val acc 0.9200
+epoch 20 loss 0.764 val acc 0.9224
+epoch 21 loss 0.761 val acc 0.9229
+epoch 22 loss 0.757 val acc 0.9330
+epoch 23 loss 0.748 val acc 0.9289
+epoch 24 loss 0.743 val acc 0.9199
+epoch 25 loss 0.739 val acc 0.9276
+epoch 26 loss 0.734 val acc 0.9328
+epoch 27 loss 0.732 val acc 0.9259
+epoch 28 loss 0.731 val acc 0.9353
+epoch 29 loss 0.725 val acc 0.9338
+epoch 30 loss 0.721 val acc 0.9319
+epoch 31 loss 0.720 val acc 0.9345
+epoch 32 loss 0.715 val acc 0.9358
+epoch 33 loss 0.713 val acc 0.9356
+epoch 34 loss 0.710 val acc 0.9351
+epoch 35 loss 0.712 val acc 0.9357
+epoch 36 loss 0.705 val acc 0.9353
+epoch 37 loss 0.707 val acc 0.9355
+epoch 38 loss 0.706 val acc 0.9341
+epoch 39 loss 0.707 val acc 0.9360
+epoch 40 loss 0.708 val acc 0.9362
+test acc 0.9228 (best val 0.9362), 105 s
+confusion (rows = true):
+          silence unknown    zero     one     two   three    four    five     six   seven   eight    nine
+  silence     297       2       0       0       0       1       0       0       0       0       0       0
+  unknown      14    3434      28      39      15      51      68      44       3      17      16      21
+     zero       4      13     382       0       5       3       1       0       0       9       1       0
+      one       1      29       0     365       0       0       1       1       0       0       0       2
+      two       0      18       4       0     391       1       4       0       1       0       5       0
+    three       1      15       0       0       4     371       0       2       2       1       8       1
+     four       0      41       0       2       2       0     354       0       1       0       0       0
+     five       1      33       0       3       0       0       0     405       0       1       1       1
+      six       2       8       0       0       0       0       0       1     377       1       5       0
+    seven       0       9       0       0       0       0       0       0       5     392       0       0
+    eight       1      18       0       0       0       4       0       2       1       1     380       1
+     nine       0      25       0       0       0       0       0       4       0       0       0     379

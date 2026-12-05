@@ -1,0 +1,69 @@
+vocabulary commands: zero, one, two, three, four, five, six, seven, eight, nine, computer, open, close, hold, release, point, rest, stop
+train: 81195 keyword, 68800 unknown pool; val 16105; test 16684
+training clips per keyword: zero 4997, one 7140, two 7111, three 6966, four 6955, five 7240, six 6934, seven 6593, eight 5742, nine 5763, computer 1141, open 2428, close 1447, hold 1156, release 920, point 2653, rest 980, stop 5029
+arch tc_m: 68308 parameters, 1060224 multiply-adds per inference
+epoch  1 loss 2.295 val acc 0.5237
+epoch  2 loss 1.626 val acc 0.7221
+epoch  3 loss 1.250 val acc 0.7931
+epoch  4 loss 1.093 val acc 0.8043
+epoch  5 loss 1.023 val acc 0.8307
+epoch  6 loss 0.977 val acc 0.8528
+epoch  7 loss 0.942 val acc 0.8399
+epoch  8 loss 0.914 val acc 0.8528
+epoch  9 loss 0.886 val acc 0.8730
+epoch 10 loss 0.868 val acc 0.8627
+epoch 11 loss 0.855 val acc 0.8767
+epoch 12 loss 0.837 val acc 0.8851
+epoch 13 loss 0.819 val acc 0.8842
+epoch 14 loss 0.812 val acc 0.8795
+epoch 15 loss 0.799 val acc 0.8885
+epoch 16 loss 0.795 val acc 0.8883
+epoch 17 loss 0.780 val acc 0.8900
+epoch 18 loss 0.774 val acc 0.8944
+epoch 19 loss 0.768 val acc 0.8900
+epoch 20 loss 0.763 val acc 0.8971
+epoch 21 loss 0.751 val acc 0.9005
+epoch 22 loss 0.748 val acc 0.9050
+epoch 23 loss 0.748 val acc 0.9059
+epoch 24 loss 0.738 val acc 0.9079
+epoch 25 loss 0.736 val acc 0.9056
+epoch 26 loss 0.728 val acc 0.9072
+epoch 27 loss 0.726 val acc 0.9092
+epoch 28 loss 0.719 val acc 0.9122
+epoch 29 loss 0.715 val acc 0.9093
+epoch 30 loss 0.707 val acc 0.9146
+epoch 31 loss 0.707 val acc 0.9144
+epoch 32 loss 0.699 val acc 0.9162
+epoch 33 loss 0.698 val acc 0.9178
+epoch 34 loss 0.697 val acc 0.9159
+epoch 35 loss 0.695 val acc 0.9190
+epoch 36 loss 0.693 val acc 0.9188
+epoch 37 loss 0.690 val acc 0.9192
+epoch 38 loss 0.694 val acc 0.9192
+epoch 39 loss 0.688 val acc 0.9197
+epoch 40 loss 0.684 val acc 0.9198
+test acc 0.9177 (best val 0.9198), 191 s
+test acc by source: mswc 0.8935 (8266 clips), sc 0.9393 (8118 clips), silence 1.0 (300 clips)
+confusion (rows = true):
+          silence unknown    zero     one     two   three    four    five     six   seven   eight    nine compute    open   close    hold release   point    rest    stop
+  silence     300       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+  unknown      16    6067      22      22      17      60      62      32      13      22      24      29      19      22      34      31      25      26      28      29
+     zero       2      34     589       0       6       1       0       0       1       2       0       0       2       0       0       0       0       0       0       0
+      one       1      40       0     726       0       0       2       4       0       0       0       8       0       1       2       2       0      13       0       0
+      two       0      46       8       1     742       4       5       0       0       1       6       0       0       0       1       4       0       0       1       5
+    three       0      51       0       0      20     718       0       1       1       2       4       1       0       0       1       0       5       1       0       0
+     four       2      52       0       7       2       1     714       3       0       0       0       1       0       0       4      10       0       4       0       0
+     five       1      60       0       3       0       0       0     755       0       1       3       3       0       0       5       0       0      10       2       2
+      six       1      29       1       0       5       5       0       0     743       3       4       0       0       0       1       0       0       0       1       1
+    seven       1      37       1       0       1       1       0       0       6     753       1       0       0       5       0       0       0       0       0       0
+    eight       2      29       0       0       3       5       0       0       3       0     699       0       0       1       0       2       1       0       2       0
+     nine       0      40       0       4       0       1       0      10       0       0       0     671       0       1       0       1       1       3       0       1
+ computer       0      14       0       0       0       0       0       0       0       0       0       0     128       0       0       0       0       0       0       0
+     open       0      15       0       1       0       1       0       0       0       2       0       0       0     285       0       1       0       0       0       0
+    close       0      18       0       0       1       0       0       0       0       0       0       0       0       0     157       2       0       1       1       0
+     hold       0      10       0       1       1       0       2       0       0       0       0       0       0       1       1     128       0       0       0       1
+  release       0       5       0       0       0       3       0       0       0       0       0       0       0       0       0       0     107       1       0       0
+    point       0      19       0       4       0       1       0       3       0       0       0       0       0       1       1       2       1     300       0       1
+     rest       0       8       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0     114       0
+     stop       1      33       0       0       0       0       0       0       0       1       0       0       0       1       0       0       0       0       0     615
+most common mistakes: unknown->four 62, five->unknown 60, unknown->three 60, four->unknown 52, three->unknown 51, two->unknown 46, nine->unknown 40, one->unknown 40, seven->unknown 37, unknown->close 34

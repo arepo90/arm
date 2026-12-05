@@ -1,0 +1,72 @@
+/home/arepo/brazo/teensy/scripts/kws/train.py:202: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p)
+vocabulary commands: zero, one, two, three, four, five, six, seven, eight, nine, computer, open, close, hold, release, point, rest, stop
+train: 81195 keyword, 68800 unknown pool; val 16105; test 16684
+training clips per keyword: zero 4997, one 7140, two 7111, three 6966, four 6955, five 7240, six 6934, seven 6593, eight 5742, nine 5763, computer 1141, open 2428, close 1447, hold 1156, release 920, point 2653, rest 980, stop 5029
+arch tc_m: 68308 parameters, 1060224 multiply-adds per inference
+epoch  1 loss 2.326 val acc 0.5514
+epoch  2 loss 1.615 val acc 0.7323
+epoch  3 loss 1.245 val acc 0.7934
+epoch  4 loss 1.090 val acc 0.8232
+epoch  5 loss 1.020 val acc 0.8227
+epoch  6 loss 0.968 val acc 0.8473
+epoch  7 loss 0.939 val acc 0.8586
+epoch  8 loss 0.911 val acc 0.8554
+epoch  9 loss 0.881 val acc 0.8636
+epoch 10 loss 0.865 val acc 0.8704
+epoch 11 loss 0.846 val acc 0.8789
+epoch 12 loss 0.829 val acc 0.8735
+epoch 13 loss 0.823 val acc 0.8796
+epoch 14 loss 0.807 val acc 0.8898
+epoch 15 loss 0.799 val acc 0.8894
+epoch 16 loss 0.789 val acc 0.8943
+epoch 17 loss 0.778 val acc 0.8868
+epoch 18 loss 0.773 val acc 0.8987
+epoch 19 loss 0.766 val acc 0.8956
+epoch 20 loss 0.763 val acc 0.8974
+epoch 21 loss 0.755 val acc 0.9012
+epoch 22 loss 0.749 val acc 0.8982
+epoch 23 loss 0.744 val acc 0.9007
+epoch 24 loss 0.738 val acc 0.9012
+epoch 25 loss 0.733 val acc 0.9075
+epoch 26 loss 0.728 val acc 0.9072
+epoch 27 loss 0.720 val acc 0.9070
+epoch 28 loss 0.715 val acc 0.9093
+epoch 29 loss 0.708 val acc 0.9112
+epoch 30 loss 0.705 val acc 0.9141
+epoch 31 loss 0.704 val acc 0.9146
+epoch 32 loss 0.701 val acc 0.9142
+epoch 33 loss 0.696 val acc 0.9167
+epoch 34 loss 0.695 val acc 0.9169
+epoch 35 loss 0.693 val acc 0.9171
+epoch 36 loss 0.684 val acc 0.9175
+epoch 37 loss 0.686 val acc 0.9183
+epoch 38 loss 0.687 val acc 0.9177
+epoch 39 loss 0.687 val acc 0.9186
+epoch 40 loss 0.684 val acc 0.9185
+test acc 0.9177 (best val 0.9186), 209 s
+test acc by source: mswc 0.8934 (8266 clips), sc 0.9395 (8118 clips), silence 0.9967 (300 clips)
+confusion (rows = true):
+          silence unknown    zero     one     two   three    four    five     six   seven   eight    nine compute    open   close    hold release   point    rest    stop
+  silence     299       1       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0
+  unknown      17    6052      26      27      14      60      56      38      16      24      21      26      20      21      39      36      31      22      29      25
+     zero       2      34     590       0       5       1       0       0       0       3       0       0       2       0       0       0       0       0       0       0
+      one       1      47       0     717       0       0       5       3       0       0       0       6       0       0       1       4       0      15       0       0
+      two       0      51       4       4     742       7       2       0       1       1       4       0       1       0       0       4       0       0       1       2
+    three       0      47       0       0      19     720       1       1       0       2      10       1       0       0       1       0       1       2       0       0
+     four       2      50       0       5       1       2     720       2       0       0       0       0       0       0       2       8       0       8       0       0
+     five       1      55       0       4       0       1       0     759       0       1       1       3       0       1       2       0       0      14       2       1
+      six       0      30       1       0       2       4       0       0     749       0       2       0       0       0       1       0       0       2       2       1
+    seven       0      39       0       0       1       2       0       0       9     750       1       0       0       3       0       0       1       0       0       0
+    eight       1      25       0       0       0       5       0       0       2       1     701       0       0       2       0       4       3       0       3       0
+     nine       0      45       0       7       0       2       0      10       0       0       1     663       0       0       0       1       1       3       0       0
+ computer       0       9       0       0       0       0       0       0       0       0       0       0     133       0       0       0       0       0       0       0
+     open       0      14       0       0       0       0       0       1       0       2       0       0       0     287       0       1       0       0       0       0
+    close       0      13       0       0       0       0       0       0       0       0       0       0       0       0     161       4       1       0       1       0
+     hold       0       9       0       1       2       0       6       1       0       0       0       0       0       2       2     122       0       0       0       0
+  release       0       3       0       0       0       1       0       0       0       0       0       0       0       0       0       0     111       1       0       0
+    point       0      16       0       4       0       1       0       2       0       0       0       0       0       0       2       4       0     302       1       1
+     rest       0       9       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0       0     113       0
+     stop       0      27       0       0       2       0       0       0       0       2       0       0       0       0       0       0       0       0       0     620
+most common mistakes: unknown->three 60, unknown->four 56, five->unknown 55, two->unknown 51, four->unknown 50, one->unknown 47, three->unknown 47, nine->unknown 45, seven->unknown 39, unknown->close 39
+wrote /home/arepo/brazo/teensy/scripts/kws/build/commands/kws_model.h + kws_labels.h: tc_m, 68308 parameters, 1060224 multiply-adds, activations 2 x 3136 floats
