@@ -1,0 +1,12 @@
+# Automated Grip Assistance System: a tendon-driven prosthetic hand
+
+Supporting files for the final report (Section 11, "Digital appendices").
+
+| Folder | Appendix | Content |
+| --- | --- | --- |
+| [`firmware/`](firmware) | A | Bare-metal C for the Teensy 4.1 (drivers, control library, voice pipeline), host tests |
+| [`test-data/`](test-data) | B | Raw logs of the tests in Section 8, and the scripts that make the report's figures |
+| [`cad/`](cad) | C | Hand and forearm assembly (STEP, SLDASM) |
+| [`electronics/`](electronics) | D | Schematic, PCB layout and Gerber files |
+| [`voice-model/`](voice-model) | E | Training and quantisation scripts, test-set results |
+| [`phone-app/`](phone-app) | F | Companion web app (own repository) |
