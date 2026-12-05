@@ -1,7 +1,5 @@
 # Automated Grip Assistance System: a tendon-driven prosthetic hand
 
-Supporting files for the final report (Section 11, "Digital appendices").
-
 | Folder | Appendix | Content |
 | --- | --- | --- |
 | [`firmware/`](firmware) | A | Bare-metal C for the Teensy 4.1 (drivers, control library, voice pipeline), host tests |
